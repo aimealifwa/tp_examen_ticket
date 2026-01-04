@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 // Couleurs basées sur les maquettes Figma (Page 3)
-const Color primaryColor = Color(0xFF44388C); // #44388C (Violet foncé)
+const Color primaryColor = Color(0xFF44388C); // #44388 (Violet foncé)
 const Color secondaryColor = Color(0xFF655209); // #655209 (Vert/Marron - peu utilisé dans la maquette, je vais privilégier accentColor pour l'action)
 const Color accentColor = Color(0xFFF25E7A); // #F25E7A (Rose/Rouge vif)
 const Color whiteColor = Colors.white;

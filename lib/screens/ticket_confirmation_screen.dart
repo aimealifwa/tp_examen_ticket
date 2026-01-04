@@ -8,7 +8,7 @@ class TicketConfirmationScreen extends StatelessWidget {
 
   // Données de ticket simulées (à remplacer par des données réelles de la DB)
   final String ticketNumber = '0001';
-  final String passengerName = 'JEAN PAUL MMMM';
+  final String passengerName = 'AIME ALIFWA MMMM';
   final String departureCity = 'BUNIA';
   final String arrivalCity = 'BUNIA';
   final String departureTime = '10:00';
